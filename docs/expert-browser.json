@@ -1,0 +1,270 @@
+{
+  "scenarios": [
+    {
+      "task": "Очки с зеркальными линзами до 5 000 ₽",
+      "expected": "FLOW RACE",
+      "A": {
+        "features": 13,
+        "results": [
+          "FLOW RACE"
+        ]
+      },
+      "B": {
+        "features": 4,
+        "results": [
+          "FLOW RACE"
+        ]
+      }
+    },
+    {
+      "task": "Обувь для асфальта, размер 42, до 12 000 ₽",
+      "expected": "STRIDE 01, STRIDE 02",
+      "A": {
+        "features": 13,
+        "results": [
+          "STRIDE 01",
+          "STRIDE 02"
+        ]
+      },
+      "B": {
+        "features": 3,
+        "results": [
+          "STRIDE 01",
+          "STRIDE 02"
+        ]
+      }
+    },
+    {
+      "task": "Ролик для восстановления до 3 000 ₽",
+      "expected": "RESET 30",
+      "A": {
+        "features": 13,
+        "results": [
+          "RESET 30"
+        ]
+      },
+      "B": {
+        "features": 4,
+        "results": [
+          "RESET 30"
+        ]
+      }
+    },
+    {
+      "task": "Мяч для волейбола до 5 000 ₽",
+      "expected": "AIR VOLLEY, COURT 5",
+      "A": {
+        "features": 13,
+        "results": [
+          "AIR VOLLEY",
+          "COURT 5"
+        ]
+      },
+      "B": {
+        "features": 4,
+        "results": [
+          "AIR VOLLEY",
+          "COURT 5"
+        ]
+      }
+    }
+  ],
+  "layouts": [
+    {
+      "width": 320,
+      "route": "/",
+      "content": 320,
+      "left": 0,
+      "padding": 0
+    },
+    {
+      "width": 320,
+      "route": "/catalog",
+      "content": 320,
+      "left": 0,
+      "padding": 16
+    },
+    {
+      "width": 320,
+      "route": "/product/stride-01",
+      "content": 320,
+      "left": 0,
+      "padding": 16
+    },
+    {
+      "width": 320,
+      "route": "/favorites",
+      "content": 320,
+      "left": 0,
+      "padding": 16
+    },
+    {
+      "width": 320,
+      "route": "/cart",
+      "content": 320,
+      "left": 0,
+      "padding": 16
+    },
+    {
+      "width": 320,
+      "route": "/checkout",
+      "content": 320,
+      "left": 0,
+      "padding": 16
+    },
+    {
+      "width": 320,
+      "route": "/study",
+      "content": 320,
+      "left": 0,
+      "padding": 16
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "content": 390,
+      "left": 0,
+      "padding": 0
+    },
+    {
+      "width": 390,
+      "route": "/catalog",
+      "content": 390,
+      "left": 0,
+      "padding": 16
+    },
+    {
+      "width": 390,
+      "route": "/product/stride-01",
+      "content": 390,
+      "left": 0,
+      "padding": 16
+    },
+    {
+      "width": 390,
+      "route": "/favorites",
+      "content": 390,
+      "left": 0,
+      "padding": 16
+    },
+    {
+      "width": 390,
+      "route": "/cart",
+      "content": 390,
+      "left": 0,
+      "padding": 16
+    },
+    {
+      "width": 390,
+      "route": "/checkout",
+      "content": 390,
+      "left": 0,
+      "padding": 16
+    },
+    {
+      "width": 390,
+      "route": "/study",
+      "content": 390,
+      "left": 0,
+      "padding": 16
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "content": 768,
+      "left": 0,
+      "padding": 0
+    },
+    {
+      "width": 768,
+      "route": "/catalog",
+      "content": 768,
+      "left": 0,
+      "padding": 25
+    },
+    {
+      "width": 768,
+      "route": "/product/stride-01",
+      "content": 768,
+      "left": 0,
+      "padding": 25
+    },
+    {
+      "width": 768,
+      "route": "/favorites",
+      "content": 768,
+      "left": 0,
+      "padding": 25
+    },
+    {
+      "width": 768,
+      "route": "/cart",
+      "content": 768,
+      "left": 0,
+      "padding": 25
+    },
+    {
+      "width": 768,
+      "route": "/checkout",
+      "content": 768,
+      "left": 0,
+      "padding": 25
+    },
+    {
+      "width": 768,
+      "route": "/study",
+      "content": 768,
+      "left": 0,
+      "padding": 25
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "content": 1440,
+      "left": 0,
+      "padding": 0
+    },
+    {
+      "width": 1440,
+      "route": "/catalog",
+      "content": 1440,
+      "left": 0,
+      "padding": 44
+    },
+    {
+      "width": 1440,
+      "route": "/product/stride-01",
+      "content": 1440,
+      "left": 0,
+      "padding": 44
+    },
+    {
+      "width": 1440,
+      "route": "/favorites",
+      "content": 1440,
+      "left": 0,
+      "padding": 44
+    },
+    {
+      "width": 1440,
+      "route": "/cart",
+      "content": 1440,
+      "left": 0,
+      "padding": 44
+    },
+    {
+      "width": 1440,
+      "route": "/checkout",
+      "content": 1440,
+      "left": 0,
+      "padding": 44
+    },
+    {
+      "width": 1440,
+      "route": "/study",
+      "content": 1440,
+      "left": 0,
+      "padding": 44
+    }
+  ]
+}

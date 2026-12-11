@@ -1,0 +1,81 @@
+{
+  "method": "Структурное экспертное сравнение; измерено число доступных параметров, пользовательские времена не собирались.",
+  "totalFeatures": 13,
+  "rows": [
+    {
+      "category": "Бег",
+      "A": 13,
+      "B": 3,
+      "irrelevantA": 10,
+      "irrelevantB": 0,
+      "reduction": "76.9"
+    },
+    {
+      "category": "Вода",
+      "A": 13,
+      "B": 4,
+      "irrelevantA": 9,
+      "irrelevantB": 0,
+      "reduction": "69.2"
+    },
+    {
+      "category": "Зал",
+      "A": 13,
+      "B": 4,
+      "irrelevantA": 9,
+      "irrelevantB": 0,
+      "reduction": "69.2"
+    },
+    {
+      "category": "Игровые",
+      "A": 13,
+      "B": 4,
+      "irrelevantA": 9,
+      "irrelevantB": 0,
+      "reduction": "69.2"
+    }
+  ],
+  "tasks": [
+    {
+      "name": "Очки с зеркальными линзами до 5 000 ₽",
+      "filters": {
+        "category": "Вода",
+        "feature": "Зеркальные линзы",
+        "maxPrice": "5000"
+      },
+      "steps": 3,
+      "result": "FLOW RACE"
+    },
+    {
+      "name": "Обувь для асфальта, размер 42, до 12 000 ₽",
+      "filters": {
+        "category": "Бег",
+        "feature": "Асфальт",
+        "size": "42",
+        "maxPrice": "12000"
+      },
+      "steps": 4,
+      "result": "STRIDE 01, STRIDE 02"
+    },
+    {
+      "name": "Ролик для восстановления до 3 000 ₽",
+      "filters": {
+        "category": "Зал",
+        "feature": "Восстановление",
+        "maxPrice": "3000"
+      },
+      "steps": 3,
+      "result": "RESET 30"
+    },
+    {
+      "name": "Мяч для волейбола до 5 000 ₽",
+      "filters": {
+        "category": "Игровые",
+        "feature": "Волейбол",
+        "maxPrice": "5000"
+      },
+      "steps": 3,
+      "result": "AIR VOLLEY, COURT 5"
+    }
+  ]
+}

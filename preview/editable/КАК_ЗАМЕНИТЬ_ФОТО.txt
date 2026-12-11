@@ -1,0 +1,41 @@
+SEKTOR v05 — версия с заменяемыми фотографиями
+
+1. Распакуй весь архив, не перемещай index.html отдельно от папки images.
+2. Открой index.html в браузере (Chrome/Safari). Все функции работают без React и интернета.
+3. Чтобы заменить фото, сохрани новое изображение в формате JPEG с точно таким же именем, как в списке ниже, в папке images. Подтверди замену. Не меняй расширение на PNG, не удаляй папку.
+4. Обнови страницу (Cmd+R), при необходимости Cmd+Shift+R. Сайт будет показывать новое фото.
+5. Для товара новое фото автоматически используется в каталоге, карточке, избранном и корзине.
+6. Это отдельная редактируемая HTML-версия. В автономной версии SEKTOR_prototype_v05.html картинки встроены внутрь; изменения в этой папке не затрагивают её, React или Figma.
+7. Для обновления фотографии в React замени одноимённый JPG в public/assets исходного проекта.
+
+Список изображений (рекомендация: сопоставимый формат/соотношение сторон):
+hero.jpg — Главный баннер (1672×941 px)
+category-00.jpg — Бег (828×462 px)
+category-01.jpg — Вода (828×462 px)
+category-02.jpg — Зал (828×463 px)
+category-03.jpg — Игровые (828×463 px)
+
+product-00.jpg — STRIDE 01 / Бег (354×354 px)
+product-01.jpg — FLOW RACE / Вода (354×354 px)
+product-02.jpg — CARRY 24 / Зал (354×354 px)
+product-03.jpg — PACE SHELL / Бег (354×354 px)
+product-04.jpg — COURT 5 / Игровые (354×354 px)
+product-05.jpg — STREAM CAP / Вода (354×354 px)
+product-06.jpg — CORE WEIGHT / Зал (354×354 px)
+product-07.jpg — FIELD PRO / Игровые (354×354 px)
+product-08.jpg — RALLY 98 / Игровые (354×354 px)
+product-09.jpg — TEMPO SHORT / Зал (354×354 px)
+product-10.jpg — RELOAD 750 / Зал (354×354 px)
+product-11.jpg — STRIDE 02 / Бег (354×354 px)
+product-12.jpg — TRAIL X / Бег (354×354 px)
+product-13.jpg — WAVE 5 / Вода (354×354 px)
+product-14.jpg — KICK 01 / Вода (354×354 px)
+product-15.jpg — FIN FLOW / Вода (354×354 px)
+product-16.jpg — RESIST SET / Зал (354×354 px)
+product-17.jpg — CORE FIT / Зал (354×354 px)
+product-18.jpg — RESET 30 / Зал (354×354 px)
+product-19.jpg — COURT 7 / Игровые (354×354 px)
+product-20.jpg — AIR VOLLEY / Игровые (354×354 px)
+product-21.jpg — PACE CAP / Бег (354×354 px)
+product-22.jpg — RACE SOCK / Бег (354×354 px)
+product-23.jpg — POOL PACK / Вода (354×354 px)

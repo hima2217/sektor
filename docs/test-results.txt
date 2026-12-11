@@ -1,0 +1,47 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> sektor-sport@0.5.0 test
+> node --test src/test/*.test.js
+
+✔ GET catalogue returns valid JSON and 24 records (17.816614ms)
+✔ GET single product and 404 state (2.274142ms)
+✔ API invalid route and unsupported methods (5.768829ms)
+✔ asset and malformed URL errors do not fall back to HTML (1.448612ms)
+✔ API product endpoint returns each catalogue record (25.10636ms)
+✔ category, query and feature selection (1.704057ms)
+✔ price and sorted results (0.301203ms)
+✔ size selection (0.133751ms)
+✔ cart add, quantity, total and remove (0.703756ms)
+✔ catalogue schema and feature lists cover all 24 products without duplicate ids/images (4.081876ms)
+✔ all 13 universal options vs 3–4 contextual options, same functional results (1.101916ms)
+✔ cart normalization rejects invalid data, merges repeated sizes and caps quantity (0.790028ms)
+✔ descending and novelty ordering, filters compose without mutating catalogue (0.523858ms)
+✔ research audit reproduces the four control scenarios and actual feature counts (0.587554ms)
+✔ HTTP client passes AbortSignal and handles good response (1.48501ms)
+✔ HTTP client rejects server error and malformed JSON payload (0.619166ms)
+✔ page gutters stay equal for checkout, cart, product, favorites and catalog at all tested breakpoints (60.705424ms)
+✔ CTA and stats use a wrapping group with explicit gap; checkout uses internal padding (0.231088ms)
+✔ editable preview, if generated, reuses the same JS and all 29 existing image files (37.568897ms)
+✔ standalone homepage renders the four photo categories and navigation (26.127364ms)
+✔ catalogue filtering and active filter removal via preview controls (9.113795ms)
+✔ product size selection, favorites, cart quantity and deletion (3.07605ms)
+✔ two research variants present different feature sets after category selection (7.474169ms)
+✔ all embedded product and category image variables resolve (7.437422ms)
+✔ deep-linked search and category, query editing and reset (4.527764ms)
+✔ dependent feature and size are cleared on category change (5.803991ms)
+✔ search overlay submits, repeats the same query, and Escape closes it (6.661154ms)
+✔ mobile menu, mobile filter open state and keyboard dismissal (12.31986ms)
+✔ adding two sizes separately and restoring saved state after reload (4.457612ms)
+✔ checkout validation and successful demonstration only; cart cleared (3.237002ms)
+✔ invalid routes and products show safe fallback (3.962279ms)
+✔ malformed persisted storage and impossible product sizes are safe (1.869296ms)
+✔ checkout has address, clear confirmation, and no educational copy (1.170933ms)
+✔ home hero has independent CTA group and footer retains research and categories (1.231501ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 301.67469

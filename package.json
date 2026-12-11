@@ -1,0 +1,23 @@
+{
+  "name": "sektor-sport",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build",
+    "start": "node server/index.mjs",
+    "test": "node --test src/test/*.test.js",
+    "research": "node scripts/research-audit.mjs",
+    "preview:build": "node scripts/build-preview.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "7.18.7"
+  },
+  "devDependencies": {
+    "vite": "6.4.6",
+    "@vitejs/plugin-react": "^4.7.0"
+  }
+}

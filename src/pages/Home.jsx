@@ -1,0 +1,13 @@
+import React from 'react';
+import {Link} from 'react-router-dom';
+import {useShop} from '../context/ShopContext';
+import ProductCard from '../components/ProductCard';
+import {ProductStatus} from '../components/State';
+import Icon from '../components/Icon';
+export const CategoryTiles=()=> <div className="category-grid">{[['Бег','RUN'],['Вода','WATER'],['Зал','TRAIN'],['Игровые','PLAY']].map(([category,mark],i)=><Link to={'/catalog?category='+category} key={category} className="category-tile" style={{'--category-photo':'url(/assets/category-0'+i+'.jpg)'}}><span className="category-photo"/><span className="micro category-index">{mark} / 0{i+1}</span><div className="category-title-row"><strong className="tile-title">{category}</strong><span className="tile-action"><Icon name="arrow"/></span></div></Link>)}</div>;
+export default function Home(){const shop=useShop();return <div className="screen">
+  <div className="hero"><div className="hero-photo"/><div className="hero-content"><div className="micro eyebrow">SEKTOR / коллекция 2026</div><h1>Территория<span className="accent">движения.</span></h1><p>Экипировка для тех, кто тренируется по своим правилам. В воде, на дистанции, в зале и на площадке.</p><div className="hero-actions"><Link className="button" to="/catalog">В каталог <Icon name="arrow"/></Link><div className="hero-kicker">24 ТОВАРА &nbsp; / &nbsp; 04 НАПРАВЛЕНИЯ</div></div></div><div className="micro hero-code">ФУНКЦИЯ /<br/>ФОРМА /<br/>ДВИЖЕНИЕ</div></div>
+  <div className="shell"><section className="section"><div className="section-head"><div><div className="micro eyebrow">Выбор по направлению</div><h2 className="display-title">Найди свой сектор</h2></div><Link className="link-btn" to="/catalog">Все товары</Link></div><CategoryTiles/></section>
+  <section className="section"><div className="section-head"><div><div className="micro eyebrow">Экипировка / подборка</div><h2 className="display-title">В твоём ритме</h2></div><Link className="button secondary" to="/catalog">Смотреть каталог</Link></div><ProductStatus {...shop}><div className="product-grid">{shop.data.slice(0,6).map(p=><ProductCard key={p.id} product={p}/>)}</div></ProductStatus></section>
+  <section className="section"><div className="editorial"><div><div className="micro eyebrow">SEKTOR / philosophy</div><h2>Не форма. Характер.</h2><p>Технический подход к спортивному выбору. Не просто красивый товар — подходящая экипировка под твою задачу.</p><Link className="button" to="/catalog">Подобрать экипировку</Link></div><div className="micro">ВЫБЕРИ СРЕДУ<br/>ОПРЕДЕЛИ ЦЕЛЬ<br/>ДВИГАЙСЯ</div></div></section></div>
+  </div>}
